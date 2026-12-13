@@ -1,5 +1,9 @@
 # Mademoiselle, My Way
 
+[![make.fun competition](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![make.fun rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Richat1801/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186-entry/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![make.fun reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/Richat1801/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186-entry/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+
 ![Node](https://img.shields.io/badge/Node-22%2B-339933)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![make.fun](https://img.shields.io/badge/make.fun-entry-purple)
